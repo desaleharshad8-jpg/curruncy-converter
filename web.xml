@@ -1,0 +1,11 @@
+<web-app>
+    <servlet>
+        <servlet-name>CurrencyServlet</servlet-name>
+        <servlet-class>main.CurrencyServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CurrencyServlet</servlet-name>
+        <url-pattern>/convert</url-pattern>
+    </servlet-mapping>
+</web-app>
+ 
